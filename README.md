@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/latest"><img src="https://img.shields.io/badge/version-0.9.3-1c7ed6" alt="Version 0.9.3"></a>
+  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/latest"><img src="https://img.shields.io/badge/version-0.9.4-1c7ed6" alt="Version 0.9.4"></a>
   <img src="https://img.shields.io/badge/Blender-4.2%2B-e87d0d?logo=blender&logoColor=white" alt="Blender 4.2+">
   <img src="https://img.shields.io/badge/Unreal-MetaHuman-313131?logo=unrealengine&logoColor=white" alt="MetaHuman">
   <img src="https://img.shields.io/badge/licence-GPL--3.0-5d6470" alt="GPL-3.0">
 </p>
 
 <p align="center">
-  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.3/rigify_for_ue-0.9.3.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Frigify-for-ue-releases%2Fmain%2Findex.json&blender_version_min=4.2.0"><img src="https://img.shields.io/badge/%E2%87%A9%20Glisser%20dans%20Blender-install-1c7ed6?style=for-the-badge&logo=blender&logoColor=white" alt="Glisser dans Blender"></a><br>
+  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.4/rigify_for_ue-0.9.4.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Frigify-for-ue-releases%2Fmain%2Findex.json&blender_version_min=4.2.0"><img src="https://img.shields.io/badge/%E2%87%A9%20Glisser%20dans%20Blender-install-1c7ed6?style=for-the-badge&logo=blender&logoColor=white" alt="Glisser dans Blender"></a><br>
   <sub>Glissez ce bouton dans la fenêtre de Blender : Blender propose d'ajouter le dépôt, puis installe l'add-on.
   Les mises à jour arrivent ensuite toutes seules.</sub>
 </p>
@@ -25,7 +25,7 @@ Tout se trouve dans l'onglet **Rigify UE** de la barre latérale de la vue 3D.
 | | |
 |---|---|
 | **Control rig** | Génère un rig Rigify (IK/FK, stretch, pole, snapping) calé sur le squelette MetaHuman / UE, sans toucher aux os du squelette. |
-| **Animation** | Import d'animations FBX, bake sur le squelette, export FBX prêt pour Unreal (corps et visage). |
+| **Animation** | Import d'animations FBX (squelette UE ou **Mixamo**), bake sur le squelette, export FBX prêt pour Unreal (corps et visage). |
 | **Character Builder** | Glissez un `CharacterAssemblyManifest.json` dans Blender : peau, cheveux (grooms Alembic en courbes), vêtements, physique, éclairage HDRI et caméra sont assemblés directement. |
 | **Face Engine** | Face board et bibliothèque de poses, RigLogic, éditeurs (mesh, raw, shape keys, RBF, swing/twist), sauvegardes et export DNA. |
 
@@ -51,6 +51,16 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 *Preferences > Get Extensions* (bouton **Update**). Rien d'autre à faire.
 
 ## Nouveautés
+
+### 0.9.4
+
+- **Import Mixamo** : *Import Body FK Animation* accepte les FBX Mixamo (`mixamorig:` ou `mixamorig_`).
+  L'animation est mise à l'échelle sur la hauteur du bassin et la T-pose Mixamo est recalée sur la pose
+  de repos du personnage, membre par membre (doigts compris). Le déplacement du bassin est conservé.
+- **Transfer** (en bas du panneau) : *Copy* / *Paste* d'un personnage complet vers une autre scène ou un
+  autre fichier `.blend`, et *Send to Scene* en un clic. Squelettes, control rig, face board, cheveux,
+  vêtements, animation, rig instance Face Engine et réglages Character Builder suivent. Les textures et
+  fichiers DNA restent liés par chemin absolu : ne déplacez pas le dossier du personnage.
 
 ### 0.9.3
 
