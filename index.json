@@ -1,0 +1,41 @@
+{
+  "version": "v1",
+  "blocklist": [],
+  "assetlib_auth_method": "PER_LIBRARY",
+  "data": [
+    {
+      "schema_version": "1.0.0",
+      "id": "rigify_for_ue",
+      "name": "Rigify For UE",
+      "tagline": "Rigify IK/FK control rig for MetaHuman and UE skeletons",
+      "version": "0.9.0",
+      "type": "add-on",
+      "maintainer": "Rigify For UE",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "website": "https://github.com/ThomasDM40-dev/rigify-for-ue-releases",
+      "copyright": [
+        "2026 Rigify For UE",
+        "2026 Poly Hammer (Character Builder is based on Character Assembly, LGPL-3.0-or-later; Face Engine on Character DNA, GPL-3.0)",
+        "2026 Epic Games, Inc. (OpenRigLogic DNA and RigLogic bindings, MIT License)"
+      ],
+      "permissions": {
+        "files": "Import/export FBX animation, import character manifest assets"
+      },
+      "tags": [
+        "Rigging",
+        "Animation",
+        "Import-Export"
+      ],
+      "python_versions": [
+        "3.11",
+        "3.13"
+      ],
+      "archive_url": "https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.0/rigify_for_ue-0.9.0.zip",
+      "archive_size": 39399939,
+      "archive_hash": "sha256:adc0191cbeeffd032e984a2029c3fcf0977a9f96343972c1b685caaae5a5bc45"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<h1 align="center">Rigify For UE</h1>
+
+<p align="center">
+  <b>Un control rig Rigify pour les MetaHumans et les squelettes Unreal, dans Blender.</b><br>
+  Animez avec l'IK/FK de Rigify, gardez le squelette UE intact, exportez l'animation vers Unreal.
+</p>
+
+<p align="center">
+  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/latest"><img src="https://img.shields.io/badge/version-0.9.0-1c7ed6" alt="Version 0.9.0"></a>
+  <img src="https://img.shields.io/badge/Blender-4.2%2B-e87d0d?logo=blender&logoColor=white" alt="Blender 4.2+">
+  <img src="https://img.shields.io/badge/Unreal-MetaHuman-313131?logo=unrealengine&logoColor=white" alt="MetaHuman">
+  <img src="https://img.shields.io/badge/licence-GPL--3.0-5d6470" alt="GPL-3.0">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.0/rigify_for_ue-0.9.0.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Frigify-for-ue-releases%2Fmain%2Findex.json&blender_version_min=4.2.0"><img src="https://img.shields.io/badge/%E2%87%A9%20Glisser%20dans%20Blender-install-1c7ed6?style=for-the-badge&logo=blender&logoColor=white" alt="Glisser dans Blender"></a><br>
+  <sub>Glissez ce bouton dans la fenêtre de Blender : Blender propose d'ajouter le dépôt, puis installe l'add-on.
+  Les mises à jour arrivent ensuite toutes seules.</sub>
+</p>
+
+## Ce que fait l'add-on
+
+Tout se trouve dans l'onglet **Rigify UE** de la barre latérale de la vue 3D.
+
+| | |
+|---|---|
+| **Control rig** | Génère un rig Rigify (IK/FK, stretch, pole, snapping) calé sur le squelette MetaHuman / UE, sans toucher aux os du squelette. |
+| **Animation** | Import d'animations FBX, bake sur le squelette, export FBX prêt pour Unreal (corps et visage). |
+| **Character Builder** | Glissez un `CharacterAssemblyManifest.json` dans Blender : peau, cheveux (grooms Alembic en courbes), vêtements, physique, éclairage HDRI et caméra sont assemblés directement. |
+| **Face Engine** | Face board et bibliothèque de poses, RigLogic, éditeurs (mesh, raw, shape keys, RBF, swing/twist), sauvegardes et export DNA. |
+
+## Installation
+
+**Le plus simple :** glissez le bouton bleu ci-dessus dans la fenêtre de Blender.
+
+**À la main :**
+
+1. *Edit > Preferences > Get Extensions*, menu **Repositories** (en haut à droite), **+**, **Add Remote Repository**.
+2. URL : `https://raw.githubusercontent.com/ThomasDM40-dev/rigify-for-ue-releases/main/index.json`
+3. Cochez **Check for Updates on Startup**.
+4. Cherchez **Rigify For UE** dans *Get Extensions*, puis **Install**.
+
+> [!IMPORTANT]
+> Si vous aviez installé l'add-on depuis un fichier `.zip` (*Install from Disk*), désinstallez cette copie
+> avant d'installer depuis le dépôt. Sinon Blender garde deux copies et la mise à jour automatique ne
+> remplace pas l'ancienne.
+
+## Mises à jour
+
+Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, il propose la mise à jour dans
+*Preferences > Get Extensions* (bouton **Update**). Rien d'autre à faire.
+
+## Nouveautés
+
+### 0.9.0
+
+- **IK Stretch** : le curseur *IK Stretch* des bras et des jambes fonctionne. Le squelette UE et le mesh suivent
+  le bras étiré (volume conservé comme Rigify), la main et le pied restent sous leur contrôle. Les rigs déjà
+  générés sont mis à jour à l'ouverture du fichier.
+- Bake : plus de décalage des doigts sur une animation étirée.
+- Les modules intégrés deviennent **Character Builder** et **Face Engine**.
+- Aucune fenêtre de collecte de données : l'add-on n'envoie rien.
+
+## Configuration requise
+
+- Blender 4.2 ou plus récent pour le control rig et l'animation.
+- Blender 4.5+ pour Face Engine, Blender 5.2+ pour Character Builder.
+- Windows pour l'évaluation RigLogic et l'import Alembic avancé (bibliothèques natives fournies pour Windows).
+
+## Licences et crédits
+
+Rigify For UE est distribué sous **GPL-3.0-or-later**.
+
+- **Character Builder** est une version modifiée et renommée de *Character Assembly* de Poly Hammer
+  (LGPL-3.0-or-later). **Face Engine** est une version modifiée et renommée de *Character DNA* de Poly Hammer
+  (GPL-3.0). Les modifications sont listées dans les fichiers `NOTICE.md` de chaque module. Le module natif
+  propriétaire de Character DNA n'est pas inclus : le convertisseur de mesh n'est donc pas disponible.
+- Bindings DNA et RigLogic : OpenRigLogic, Epic Games, Inc. (MIT).
+- Roues Python : PyAlembic (BSD-3-Clause), pyufbx (MIT).
+
+Rigify For UE n'est ni affilié à Poly Hammer, ni à Epic Games.
+
+## Publier une nouvelle version (mainteneur)
+
+1. Augmentez `version` dans `blender_manifest.toml` de l'add-on.
+2. `python publish.py "chemin/vers/rigify_for_ue" --notes "Ce qui change"`
+
+Le script construit le zip avec Blender, régénère `index.json`, crée la release GitHub et pousse l'index :
+les utilisateurs reçoivent la mise à jour au prochain démarrage de Blender.
