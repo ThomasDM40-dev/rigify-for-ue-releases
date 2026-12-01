@@ -8,7 +8,7 @@
       "id": "rigify_for_ue",
       "name": "Rigify For UE",
       "tagline": "Rigify IK/FK control rig for MetaHuman and UE skeletons",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "type": "add-on",
       "maintainer": "Rigify For UE",
       "license": [
@@ -22,7 +22,8 @@
         "2026 Epic Games, Inc. (OpenRigLogic DNA and RigLogic bindings, MIT License)"
       ],
       "permissions": {
-        "files": "Import/export FBX animation, import character manifest assets"
+        "files": "Import/export FBX animation, import character manifest assets",
+        "network": "Check GitHub for Rigify For UE updates"
       },
       "tags": [
         "Rigging",
@@ -33,9 +34,9 @@
         "3.11",
         "3.13"
       ],
-      "archive_url": "https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.0/rigify_for_ue-0.9.0.zip",
-      "archive_size": 39399939,
-      "archive_hash": "sha256:adc0191cbeeffd032e984a2029c3fcf0977a9f96343972c1b685caaae5a5bc45"
+      "archive_url": "https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.1/rigify_for_ue-0.9.1.zip",
+      "archive_size": 39402872,
+      "archive_hash": "sha256:a6d1cbc99c37c5b30116bb0096b1f2d6c1905e4b30ecc29b48f5d41bfbd574e6"
     }
   ]
 }
