@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/latest"><img src="https://img.shields.io/badge/version-0.9.8-1c7ed6" alt="Version 0.9.8"></a>
+  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/latest"><img src="https://img.shields.io/badge/version-0.9.9-1c7ed6" alt="Version 0.9.9"></a>
   <img src="https://img.shields.io/badge/Blender-4.2%2B-e87d0d?logo=blender&logoColor=white" alt="Blender 4.2+">
   <img src="https://img.shields.io/badge/Unreal-MetaHuman-313131?logo=unrealengine&logoColor=white" alt="MetaHuman">
   <img src="https://img.shields.io/badge/licence-GPL--3.0-5d6470" alt="GPL-3.0">
 </p>
 
 <p align="center">
-  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.8/rigify_for_ue-0.9.8.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Frigify-for-ue-releases%2Fmain%2Findex.json&blender_version_min=4.2.0"><img src="https://img.shields.io/badge/%E2%87%A9%20Glisser%20dans%20Blender-install-1c7ed6?style=for-the-badge&logo=blender&logoColor=white" alt="Glisser dans Blender"></a><br>
+  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.9/rigify_for_ue-0.9.9.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Frigify-for-ue-releases%2Fmain%2Findex.json&blender_version_min=4.2.0"><img src="https://img.shields.io/badge/%E2%87%A9%20Glisser%20dans%20Blender-install-1c7ed6?style=for-the-badge&logo=blender&logoColor=white" alt="Glisser dans Blender"></a><br>
   <sub>Glissez ce bouton dans la fenêtre de Blender : Blender propose d'ajouter le dépôt, puis installe l'add-on.
   Les mises à jour arrivent ensuite toutes seules.</sub>
 </p>
@@ -52,6 +52,12 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 *Preferences > Get Extensions* (bouton **Update**). Rien d'autre à faire.
 
 ## Nouveautés
+
+### 0.9.9
+
+- **Send to Marvelous** envoie le corps nu : les vêtements déjà portés par le personnage (tout mesh
+  déformé par le squelette du corps à part la peau) ne partent plus avec l'avatar.
+  *Export Character FBX* exporte toujours tout ce qui est visible.
 
 ### 0.9.8
 
