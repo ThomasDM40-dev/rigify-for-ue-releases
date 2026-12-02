@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/latest"><img src="https://img.shields.io/badge/version-0.9.5-1c7ed6" alt="Version 0.9.5"></a>
+  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/latest"><img src="https://img.shields.io/badge/version-0.9.6-1c7ed6" alt="Version 0.9.6"></a>
   <img src="https://img.shields.io/badge/Blender-4.2%2B-e87d0d?logo=blender&logoColor=white" alt="Blender 4.2+">
   <img src="https://img.shields.io/badge/Unreal-MetaHuman-313131?logo=unrealengine&logoColor=white" alt="MetaHuman">
   <img src="https://img.shields.io/badge/licence-GPL--3.0-5d6470" alt="GPL-3.0">
 </p>
 
 <p align="center">
-  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.5/rigify_for_ue-0.9.5.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Frigify-for-ue-releases%2Fmain%2Findex.json&blender_version_min=4.2.0"><img src="https://img.shields.io/badge/%E2%87%A9%20Glisser%20dans%20Blender-install-1c7ed6?style=for-the-badge&logo=blender&logoColor=white" alt="Glisser dans Blender"></a><br>
+  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.6/rigify_for_ue-0.9.6.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Frigify-for-ue-releases%2Fmain%2Findex.json&blender_version_min=4.2.0"><img src="https://img.shields.io/badge/%E2%87%A9%20Glisser%20dans%20Blender-install-1c7ed6?style=for-the-badge&logo=blender&logoColor=white" alt="Glisser dans Blender"></a><br>
   <sub>Glissez ce bouton dans la fenêtre de Blender : Blender propose d'ajouter le dépôt, puis installe l'add-on.
   Les mises à jour arrivent ensuite toutes seules.</sub>
 </p>
@@ -27,6 +27,7 @@ Tout se trouve dans l'onglet **Rigify UE** de la barre latérale de la vue 3D.
 | **Control rig** | Génère un rig Rigify (IK/FK, stretch, pole, snapping) calé sur le squelette MetaHuman / UE, sans toucher aux os du squelette. |
 | **Animation** | Import d'animations FBX (squelette UE ou **Mixamo**), bake sur le squelette, export FBX prêt pour Unreal (corps et visage). |
 | **Character Builder** | Glissez un `CharacterAssemblyManifest.json` dans Blender : peau, cheveux (grooms Alembic en courbes), vêtements, physique, éclairage HDRI et caméra sont assemblés directement. |
+| **Marvelous Designer** | Export du personnage complet en FBX (cm), puis **Send to Marvelous** : Marvelous s'ouvre et son plug-in *Rigify For UE - Dress* habille le personnage avec des vêtements `.zprj` (ex. CLO-SET Connect), placés et mis à sa taille. |
 | **Face Engine** | Face board et bibliothèque de poses, RigLogic, éditeurs (mesh, raw, shape keys, RBF, swing/twist), sauvegardes et export DNA. |
 
 ## Installation
@@ -51,6 +52,18 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 *Preferences > Get Extensions* (bouton **Update**). Rien d'autre à faire.
 
 ## Nouveautés
+
+### 0.9.6
+
+- **Export Character FBX** : squelette corps + visage, meshes visibles, shape keys du visage animées, en
+  centimètres. Option **Hair** (désactivée par défaut) pour ajouter cheveux, barbe, sourcils et cils en tubes.
+- **Send to Marvelous** : choisissez des vêtements `.zprj` téléchargés avec leur avatar (par exemple sur
+  CLO-SET Connect). Le personnage est exporté sans cheveux, Marvelous Designer s'ouvre, puis un clic sur
+  *Plugins > Plug-in > Rigify For UE - Dress* fait le reste : avatar en cm avec ses points d'arrangement et
+  son animation, chaque vêtement posé (bas puis hauts) et mis à la taille du personnage, puis simulé.
+- Le plug-in Marvelous (`rfue_auto_arrange.py`) est aussi disponible seul dans la release.
+- Windows uniquement pour Send to Marvelous. Testé sur Marvelous Designer 2026.0 avec un jean et un sweat de
+  Connect. Jupes, robes, chaussures et chapeaux ne sont pas encore gérés.
 
 ### 0.9.5
 
