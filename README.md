@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/latest"><img src="https://img.shields.io/badge/version-0.9.9-1c7ed6" alt="Version 0.9.9"></a>
+  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/latest"><img src="https://img.shields.io/badge/version-0.9.10-1c7ed6" alt="Version 0.9.10"></a>
   <img src="https://img.shields.io/badge/Blender-4.2%2B-e87d0d?logo=blender&logoColor=white" alt="Blender 4.2+">
   <img src="https://img.shields.io/badge/Unreal-MetaHuman-313131?logo=unrealengine&logoColor=white" alt="MetaHuman">
   <img src="https://img.shields.io/badge/licence-GPL--3.0-5d6470" alt="GPL-3.0">
 </p>
 
 <p align="center">
-  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.9/rigify_for_ue-0.9.9.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Frigify-for-ue-releases%2Fmain%2Findex.json&blender_version_min=4.2.0"><img src="https://img.shields.io/badge/%E2%87%A9%20Glisser%20dans%20Blender-install-1c7ed6?style=for-the-badge&logo=blender&logoColor=white" alt="Glisser dans Blender"></a><br>
+  <a href="https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.10/rigify_for_ue-0.9.10.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Frigify-for-ue-releases%2Fmain%2Findex.json&blender_version_min=4.2.0"><img src="https://img.shields.io/badge/%E2%87%A9%20Glisser%20dans%20Blender-install-1c7ed6?style=for-the-badge&logo=blender&logoColor=white" alt="Glisser dans Blender"></a><br>
   <sub>Glissez ce bouton dans la fenêtre de Blender : Blender propose d'ajouter le dépôt, puis installe l'add-on.
   Les mises à jour arrivent ensuite toutes seules.</sub>
 </p>
@@ -52,6 +52,16 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 *Preferences > Get Extensions* (bouton **Update**). Rien d'autre à faire.
 
 ## Nouveautés
+
+### 0.9.10
+
+- **Send to Marvelous** ne fige plus Blender : l'export tourne dans un Blender en arrière-plan, avec un
+  bandeau de progression dans la vue 3D (Échap pour annuler) et une fenêtre finale plus lisible.
+- **Ajouter des vêtements** : si le personnage est déjà ouvert dans Marvelous, les nouveaux vêtements vont
+  par-dessus ceux qu'il porte (option *Add to the Outfit in Marvelous*, décochez pour repartir de zéro).
+- **Couches automatiques** : chaque vêtement est mesuré (bas ou haut, ampleur) ; les bas passent sous les
+  hauts et le plus ample va dehors (chemise < veste < manteau), quel que soit le nom des fichiers. Une seule
+  simulation à la fin, avec moins de pas pour les tenues lourdes.
 
 ### 0.9.9
 
