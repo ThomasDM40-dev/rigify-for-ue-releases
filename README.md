@@ -53,6 +53,16 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.12
+
+- **Regenerate Control Rig** : le `root` revient sous les pieds d'un personnage déplacé (avant, il pouvait
+  rester au centre de la scène avec un cercle géant), et un personnage placé en déplaçant son rig de
+  contrôle ne revient plus au centre quand on régénère.
+- **Send to Marvelous sur tous les PC** : Marvelous est trouvé même installé ailleurs que dans
+  Program Files (autre disque, autre édition), le dossier des plug-ins est créé s'il manque, et l'export
+  marche même si les préférences de Blender n'ont pas été enregistrées. En cas d'échec, le détail est écrit
+  dans `export.log` (le chemin est affiché) : c'est ce fichier qu'il faut envoyer pour demander de l'aide.
+
 ### 0.9.11
 
 - **Plusieurs MetaHumans dans la scène** : *Generate Rig* place le contrôle `root` sous les pieds du
