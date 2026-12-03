@@ -53,6 +53,15 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.14
+
+- **Import from Marvelous** : importe l'Alembic exporté de Marvelous directement sur le personnage, à sa
+  taille et à sa place (un personnage qui n'a pas une taille humaine est envoyé réduit à Marvelous), avec
+  les frames calées sur l'animation de la scène. L'unité de l'export (mm, cm ou m) est détectée toute seule.
+- **Key A-Pose / Key T-Pose** : met tout le rig en A-pose ou en T-pose sur la frame courante (bras en FK
+  comme en IK). Placez la pose quelques dizaines de frames avant le mouvement pour que Marvelous habille
+  le personnage proprement.
+
 ### 0.9.13
 
 - **Send to Marvelous, avatar plus propre** : Marvelous reçoit un squelette simple (64 os, 4 influences par
