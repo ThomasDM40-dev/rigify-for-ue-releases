@@ -53,6 +53,16 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.11
+
+- **Plusieurs MetaHumans dans la scène** : *Generate Rig* place le contrôle `root` sous les pieds du
+  personnage, même s'il n'est pas au centre du monde (avant, il restait à l'origine).
+- **Send to Marvelous** : un personnage placé ailleurs dans la scène arrive centré dans Marvelous, pieds au
+  sol. Les vêtements suivants se rechargent plus vite, et les tenues lourdes simulent moins longtemps.
+- **Message clair si deux add-ons chargent la bibliothèque DNA** (par exemple Rigify For UE et Character
+  DNA / Character Assembly) : au lieu de l'erreur `'SwigPyObject' object has no attribute 'read'`, l'add-on
+  dit d'en garder un seul et de redémarrer Blender.
+
 ### 0.9.10
 
 - **Send to Marvelous** ne fige plus Blender : l'export tourne dans un Blender en arrière-plan, avec un
