@@ -53,6 +53,16 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.13
+
+- **Send to Marvelous, avatar plus propre** : Marvelous reçoit un squelette simple (64 os, 4 influences par
+  sommet) au lieu des 1185 os du MetaHuman, et l'export est plus rapide.
+- **Animation sans à-coup** : 10 images de transition entre la pose de repos et la première pose de
+  l'animation, pour que les vêtements ne s'agitent plus au début. La timeline de Marvelous finit avec
+  l'animation.
+- **Manches** : leur longueur suit la longueur des bras du personnage, et non plus seulement sa taille.
+- **Plus de message « Arrangement Points were not fitted »** inutile pendant l'habillage.
+
 ### 0.9.12
 
 - **Regenerate Control Rig** : le `root` revient sous les pieds d'un personnage déplacé (avant, il pouvait
