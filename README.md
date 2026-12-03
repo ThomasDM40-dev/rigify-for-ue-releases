@@ -53,6 +53,12 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.17
+
+- **Import d'un personnage (manifest ou DNA)** : il pouvait échouer avec « Existing driver on native output:
+  …_face_gui … CTRL_faceGUI … Child Of ». Le moteur visage retire maintenant les anciens drivers et objets de
+  pilotage du même personnage avant de les recréer. Les drivers faits à la main bloquent toujours, comme avant.
+
 ### 0.9.16
 
 - **Limites d'articulations** : les épaules, les contrôles FK des bras et des jambes, les doigts, la colonne,
