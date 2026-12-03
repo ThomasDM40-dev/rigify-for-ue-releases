@@ -53,6 +53,21 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.16
+
+- **Limites d'articulations** : les épaules, les contrôles FK des bras et des jambes, les doigts, la colonne,
+  le cou et la tête ne font plus que tourner (position verrouillée). Coudes et genoux ne plient que dans le
+  bon sens (5° d'hyperextension au plus), poignets, doigts, épaules et orteils restent dans une amplitude
+  humaine, en FK comme en IK. En IK, la jambe et le bras ne peuvent plus tourner sur eux-mêmes au point de
+  retourner le genou ou le coude. L'icône **Joint Limits** à côté de *Binding On* les coupe (par exemple pour
+  une mocap qui va plus loin) et les ajoute à un rig déjà généré.
+- **Tendons de la main** : un shape key par doigt fait ressortir le tendon sur le dos de la main quand le
+  doigt se tend ou que le poignet se plie vers l'arrière. Il suit l'animation et part dans l'export comme
+  morph target. Il faut un *Regenerate Control Rig* pour l'avoir sur un personnage existant.
+- **Contrôles palm** : de fines palettes posées sur le dos de la main, au lieu des grandes ellipses.
+- **Écran de chargement à l'import du manifest** : la liste de ce qui s'importe (DNA, matériaux, chaque
+  cheveu et vêtement...) s'affiche pendant l'import, au lieu d'une fenêtre blanche.
+
 ### 0.9.15
 
 - **Key A-Pose / Key T-Pose sur une frame assise ou accroupie** : tout le corps revient debout dans sa pose
