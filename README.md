@@ -53,6 +53,16 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.15
+
+- **Key A-Pose / Key T-Pose sur une frame assise ou accroupie** : tout le corps revient debout dans sa pose
+  de repos, là où se trouve le personnage (torse droit à sa hauteur de repos, seule sa place au sol est
+  gardée), et les mains, pieds et poles IK suivent. Avant, le torse restait où l'animation le mettait alors
+  que les cibles IK revenaient au repos : les bras se levaient et les genoux se pliaient. En T-pose, les bras
+  sont bien à l'horizontale.
+- **Bouton Restart Blender après une mise à jour** : il enregistre le fichier, redémarre Blender et le
+  rouvre sur la même scène.
+
 ### 0.9.14
 
 - **Import from Marvelous** : importe l'Alembic exporté de Marvelous directement sur le personnage, à sa
