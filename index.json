@@ -8,7 +8,7 @@
       "id": "rigify_for_ue",
       "name": "Rigify For UE",
       "tagline": "Rigify IK/FK control rig for MetaHuman and UE skeletons",
-      "version": "0.9.12",
+      "version": "0.9.13",
       "type": "add-on",
       "maintainer": "Rigify For UE",
       "license": [
@@ -34,9 +34,9 @@
         "3.11",
         "3.13"
       ],
-      "archive_url": "https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.12/rigify_for_ue-0.9.12.zip",
-      "archive_size": 39432902,
-      "archive_hash": "sha256:b1c487f584d229ffd290f453546580781625bee1c771b31560863344e7edb36b"
+      "archive_url": "https://github.com/ThomasDM40-dev/rigify-for-ue-releases/releases/download/v0.9.13/rigify_for_ue-0.9.13.zip",
+      "archive_size": 39436510,
+      "archive_hash": "sha256:856741ca1841847262e5f37033f9cbcde44c686e72ade8679e5b14d57716c3bf"
     }
   ]
 }
