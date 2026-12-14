@@ -53,6 +53,16 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.22
+
+- **Vêtements Marvelous cassés en pointes** : l'épaisseur ajoutée par la 0.9.21 (option Even Thickness du
+  Solidify) envoyait des points à plusieurs mètres sur les petits détails exportés par Marvelous. Option
+  retirée ; les fichiers faits avec la 0.9.21 sont réparés à l'ouverture.
+- **Vêtements qui traversent le corps dans une autre scène** : l'Alembic se lit en secondes, l'animation du
+  personnage en frames ; dans une scène à 24 ou 60 i/s (collection « Cloth » importée dans un autre projet),
+  les vêtements prenaient de l'avance ou du retard. Leur temps est maintenant verrouillé sur la cadence
+  d'origine, quelle que soit celle de la scène (sans script Python, fonctionne même sans l'addon).
+
 ### 0.9.21
 
 - **Tissus propres sur les vêtements Marvelous** : le tissu est posé sur les patrons de Marvelous, à la taille
