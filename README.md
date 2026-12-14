@@ -53,6 +53,17 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.24
+
+- **Vent dans les cheveux** (Character Builder > Physics > Wind) : la physique des cheveux est une
+  simulation Geometry Nodes, qui ne lit pas les champs de force de Blender ; un objet Wind ne faisait donc
+  rien. Choisissez un Wind (ou « + » pour en ajouter un devant le personnage) : sa rotation donne la
+  direction, sa Strength et son Noise pilotent le vent et s'animent par keyframes. En plus d'une poussée
+  constante : des rafales qui traversent la coiffure dans le sens du vent (Gust Size, Gust Speed), une
+  turbulence latérale qui sépare les mèches, et un Wind Shadow où la tête abrite les mèches derrière elle
+  (mesh de collision). Strength 100 pousse à peu près comme la gravité, quelle que soit la masse des
+  cheveux. Un bake ignore les changements de vent : supprimez-le puis rebakez.
+
 ### 0.9.23
 
 - **Hide Skin Under Garments** (section « Garment » du panneau) : Marvelous simule sur un avatar simplifié
