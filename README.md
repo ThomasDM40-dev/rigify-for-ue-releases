@@ -53,6 +53,14 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.19
+
+- **Send to Marvelous** : un personnage animé loin de sa pose de repos (par exemple le control rig déplacé
+  jusqu'à un décor) glissait jusqu'à sa place pendant la transition, sur 7 m dans le cas signalé, et
+  déchirait les vêtements. La pose de repos est maintenant placée là où le personnage se trouve à la première
+  frame : il ne se déplace plus que de quelques centimètres. Import from Marvelous ramène toujours le vêtement
+  au bon endroit. Les envois faits avec une version précédente se réimportent comme avant.
+
 ### 0.9.18
 
 - **Send to Marvelous** : le passage de la pose de repos (où l'on règle les vêtements) à la première pose de
