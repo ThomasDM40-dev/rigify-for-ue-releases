@@ -53,6 +53,13 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.18
+
+- **Send to Marvelous** : le passage de la pose de repos (où l'on règle les vêtements) à la première pose de
+  l'animation dure maintenant 45 images (~1,5 s à 30 i/s) au lieu de 10, et démarre et s'arrête en douceur.
+  Les vêtements réglés sur la première frame se déchirent beaucoup moins à l'enregistrement. L'animation
+  commence 35 images plus tard dans Marvelous ; Import from Marvelous recale toujours l'Alembic au bon endroit.
+
 ### 0.9.17
 
 - **Import d'un personnage (manifest ou DNA)** : il pouvait échouer avec « Existing driver on native output:
