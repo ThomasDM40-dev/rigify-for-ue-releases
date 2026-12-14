@@ -53,6 +53,18 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.21
+
+- **Tissus propres sur les vêtements Marvelous** : le tissu est posé sur les patrons de Marvelous, à la taille
+  réelle du matériau, comme dans Marvelous. Les matériaux BlenderKit glissés sur un vêtement ne sont plus
+  minuscules ni coupés par la projection en cube : l'addon remet les UV de patron juste après le dépôt.
+- **Section « Garment »** dans le panneau quand un vêtement est sélectionné : matériau ; Fabric (Scale,
+  Rotation du droit-fil, Fit Fabric UVs) ; Look (épaisseur en mm, lissage vue / rendu) ; Simulation (Time
+  Offset, fichier Alembic).
+- **Import from Marvelous** finit chaque vêtement : séparé, tissu posé, Subdivision (1 / 2) et 2 mm
+  d'épaisseur. Le tri sweat / pantalon se fait au début de la simulation (il pouvait mal ranger un détail
+  touchant l'autre vêtement).
+
 ### 0.9.20
 
 - **Separate Garments** (nouveau bouton sous Import from Marvelous, et option de l'import, cochée par défaut) :
