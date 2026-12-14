@@ -53,6 +53,14 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.20
+
+- **Separate Garments** (nouveau bouton sous Import from Marvelous, et option de l'import, cochée par défaut) :
+  quand Marvelous exporte tous les vêtements en un seul objet Alembic, l'addon en fait un objet par vêtement
+  (par exemple sweat et pantalon), toujours animés par l'Alembic. Chaque objet garde son vêtement avec un
+  groupe de sommets et un modificateur Mask, sans Geometry Nodes. Les petits morceaux (écusson, passants,
+  cordon) vont au vêtement qu'ils touchent.
+
 ### 0.9.19
 
 - **Send to Marvelous** : un personnage animé loin de sa pose de repos (par exemple le control rig déplacé
