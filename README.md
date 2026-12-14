@@ -53,6 +53,14 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.23
+
+- **Hide Skin Under Garments** (section « Garment » du panneau) : Marvelous simule sur un avatar simplifié
+  (64 os, 4 influences par point) alors que Blender déforme le personnage complet ; aux hanches, coudes et
+  épaules, la peau ressortait par endroits à travers le tissu. Le bouton masque la peau couverte par un
+  vêtement sur toute l'animation (30 frames vérifiées), loin des poignets, du col et des ourlets, donc sans
+  trou quand une manche se soulève. L'œil à côté du bouton active ou coupe le masque.
+
 ### 0.9.22
 
 - **Vêtements Marvelous cassés en pointes** : l'épaisseur ajoutée par la 0.9.21 (option Even Thickness du
