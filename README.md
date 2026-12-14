@@ -53,6 +53,19 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.25
+
+- **Collection « Hair Forces »** (Character Builder > Physics > Forces) : chaque champ de force rangé dans
+  cette collection agit sur les cheveux. Wind (rafales, turbulence, ombre de la tête), Force (repousse,
+  attire avec une Strength négative), Turbulence (flux de bruit de la taille du champ) et Vortex (tourbillon
+  autour de l'axe Z). Strength, Noise, Size, Seed, Falloff et distances Min/Max suivent l'objet et
+  s'animent par keyframes. Le « + » ajoute un champ orienté vers le personnage, le X le retire de la
+  collection ; Force Response règle la réaction de chaque personnage. Le Wind de la 0.9.24 y est rangé
+  automatiquement.
+- **Cheveux qui se détachent de la tête** : un bake rejoue les frames de l'animation avec laquelle il a été
+  fait. Le panneau mesure maintenant l'écart entre les racines bakées et la tête, affiche une alerte et
+  propose « Re-bake » au-delà de 2 cm ; Bake Simulation supprime l'ancien bake avant de rebaker.
+
 ### 0.9.24
 
 - **Vent dans les cheveux** (Character Builder > Physics > Wind) : la physique des cheveux est une
