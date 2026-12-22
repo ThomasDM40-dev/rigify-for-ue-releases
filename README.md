@@ -27,7 +27,7 @@ Tout se trouve dans l'onglet **Rigify UE** de la barre latérale de la vue 3D.
 | **Control rig** | Génère un rig Rigify (IK/FK, stretch, pole, snapping) calé sur le squelette MetaHuman / UE, sans toucher aux os du squelette. |
 | **Animation** | Import d'animations FBX (squelette UE ou **Mixamo**), bake sur le squelette, export FBX prêt pour Unreal (corps et visage). |
 | **Character Builder** | Glissez un `CharacterAssemblyManifest.json` dans Blender : peau, cheveux (grooms Alembic en courbes), vêtements, physique, éclairage HDRI et caméra sont assemblés directement. |
-| **Marvelous Designer** | Export du personnage complet en FBX (cm), puis **Send to Marvelous** : Marvelous s'ouvre et son plug-in *Rigify For UE - Dress* habille le personnage avec des vêtements `.zprj` (ex. CLO-SET Connect), placés et mis à sa taille. |
+| **Marvelous Designer** | Export du personnage complet en FBX (cm), puis **Send to Marvelous** : Marvelous s'ouvre et son plug-in *Rigify For UE - Dress* habille le personnage avec des vêtements `.zprj` (ex. CLO-SET Connect), placés et mis à sa taille. **Selected Meshes to Fabric** transforme en tissu des mesh de Blender (cape, manteau, jupe). |
 | **Face Engine** | Face board et bibliothèque de poses, RigLogic, éditeurs (mesh, raw, shape keys, RBF, swing/twist), sauvegardes et export DNA. |
 
 ## Installation
@@ -52,6 +52,21 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 *Preferences > Get Extensions* (bouton **Update**). Rien d'autre à faire.
 
 ## Nouveautés
+
+### 0.9.27
+
+- **Selected Meshes to Fabric** (sous Send to Marvelous) : sélectionnez la cape, le manteau ou la jupe d'un
+  personnage, et Marvelous les reçoit en vrai tissu, en place et à leur taille, avec le personnage animé comme
+  avatar. Chaque îlot UV devient un patron, cousu aux autres le long des coutures UV (un mesh sans UV est
+  refusé). Ensuite, comme d'habitude : *Plugins > Plug-in > Rigify For UE - Dress*, puis Import from Marvelous.
+  - Les doublures (faces intérieures des capes et capuches modélisées en double) sont retirées ; *Keep Linings*
+    les garde.
+  - *Sew Loose Pieces* coud entre elles les pièces d'un même mesh dont les bords se longent à moins de 3 cm.
+  - *Hold Hoods Up* fait tenir une capuche en tissu sur la tête : elle reçoit une couture au milieu, des patrons à
+    sa vraie taille, et une copie rigide cachée dessous qui suit la tête. Pour qu'elle reste cousue à la cape, les
+    deux doivent être dans le même mesh (*Ctrl+J* sinon).
+  - Les vêtements non sélectionnés restent rigides sur le personnage.
+- Avec plusieurs personnages dans la scène, sélectionner un mesh choisit maintenant le personnage qui le porte.
 
 ### 0.9.25
 
