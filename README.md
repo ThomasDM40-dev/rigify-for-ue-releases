@@ -53,6 +53,14 @@ Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, i
 
 ## Nouveautés
 
+### 0.9.28
+
+- **Selected Meshes to Fabric** : au retour de Marvelous, le tissu reprend les matériaux et les UV de texture du mesh
+  d'origine. Un mesh envoyé avec une version précédente doit être renvoyé. Un autre matériau de tissu posé dessus
+  utilise toujours les UV du tissu.
+- Le corps et l'armure traversent beaucoup moins le tissu : il est simulé avec des mailles de 10 mm au lieu de 20, et
+  son épaisseur va vers l'extérieur. Les fichiers Alembic sont plus lourds.
+
 ### 0.9.27
 
 - **Selected Meshes to Fabric** (sous Send to Marvelous) : sélectionnez la cape, le manteau ou la jupe d'un
