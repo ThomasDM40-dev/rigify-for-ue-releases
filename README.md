@@ -48,10 +48,20 @@ Tout se trouve dans l'onglet **Rigify UE** de la barre latérale de la vue 3D.
 
 ## Mises à jour
 
-Blender interroge `index.json` au démarrage. Quand une nouvelle version sort, il propose la mise à jour dans
-*Preferences > Get Extensions* (bouton **Update**). Rien d'autre à faire.
+Depuis la 0.9.29, l'add-on installe lui-même sa nouvelle version au démarrage de Blender (accès réseau activé), puis
+propose de redémarrer Blender pour l'utiliser. Pour garder la main, décochez **Update Automatically** dans les
+préférences de l'add-on : la mise à jour se fait alors avec le bouton du panneau ou dans *Preferences > Get Extensions*.
 
 ## Nouveautés
+
+### 0.9.29
+
+- **Mise à jour automatique** : au démarrage de Blender, l'add-on installe sa nouvelle version et propose de redémarrer.
+  Elle fonctionne à partir de cette version, qu'il faut donc encore installer à la main. Seul Rigify For UE est mis à
+  jour, plus les autres extensions. Se coupe avec *Update Automatically* dans les préférences de l'add-on.
+- **Selected Meshes to Fabric**, patrons plus propres : ils sont remis à plat à leur vraie taille au lieu de suivre les
+  UV du jeu, et la capuche est cousue directement à la cape. Le plug-in Marvelous coud aussi les petits segments que
+  l'import laissait ouverts et qui faisaient des trous dans les cols et capuches. Renvoyez le mesh pour en profiter.
 
 ### 0.9.28
 
